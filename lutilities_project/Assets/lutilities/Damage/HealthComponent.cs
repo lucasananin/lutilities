@@ -2,7 +2,7 @@ using UnityEngine;
 
 namespace lutilities.Damage
 {
-    public class HealthComponent : Health
+    public class HealthComponent : AbstractHealth
     {
         protected override void OnDamageTaken(DamageInfo damageInfo)
         {
