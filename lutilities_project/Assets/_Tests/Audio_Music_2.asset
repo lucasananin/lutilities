@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5471cd2885064e24397f40cb0e125744, type: 3}
+  m_Name: Audio_Music_2
+  m_EditorClassIdentifier: Assembly-CSharp::lutilities.Audio.AudioSO
+  _clip: {fileID: 8300000, guid: a6729c2ce74545848b291447dbff9f4a, type: 3}
+  _group: {fileID: 47856414513895426, guid: c1051648d1f91b742a8cbdaee09cae1e, type: 2}
+  _mute: 0
+  _bypassEffect: 0
+  _bypassListenerEffects: 0
+  _bypassReverbZones: 0
+  _loop: 0
+  _priority: 128
+  _volume: 1
+  _minPitch: 1
+  _maxPitch: 1
+  _stereoPan: 0
+  _spatialBlend: 0
+  _reverbZoneMix: 1
+  _dopplerLevel: 1
+  _spread: 0
+  _volumeRolloff: 0
+  _minDistance: 1
+  _maxDistance: 360
+  _isMusic: 1
+  _time: 0
+  _delay: 0
