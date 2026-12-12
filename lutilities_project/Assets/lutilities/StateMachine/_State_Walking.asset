@@ -10,7 +10,7 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 35432205b9a6a374bbbfe6b7cac92179, type: 3}
-  m_Name: State_Idle
+  m_Name: _State_Walking
   m_EditorClassIdentifier: Assembly-CSharp::lutilities.StateMachine.ScriptableObjects.StateSO
   _actions:
   - {fileID: 11400000, guid: c593ac383b111f74f8dd0d29b488bc67, type: 2}

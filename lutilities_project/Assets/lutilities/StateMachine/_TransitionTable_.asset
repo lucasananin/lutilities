@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 872cbaa965d1f6e4e98365d74e2060df, type: 3}
-  m_Name: TransitionTable_
+  m_Name: _TransitionTable_
   m_EditorClassIdentifier: Assembly-CSharp::lutilities.StateMachine.ScriptableObjects.TransitionTableSO
   _transitions:
-  - editor_id: "Idle \u27A4 Walking"
+  - editor_id: "_Idle \u27A4 _Walking"
     FromState: {fileID: 11400000, guid: 430e7b3975fe68d449549d260f80bde3, type: 2}
     ToState: {fileID: 11400000, guid: 14680f4119666d0468ad931f201969f9, type: 2}
     Conditions:

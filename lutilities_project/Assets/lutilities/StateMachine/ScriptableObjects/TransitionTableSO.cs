@@ -89,7 +89,7 @@ namespace lutilities.StateMachine.ScriptableObjects
         [Serializable]
         public struct TransitionItem
         {
-            public string editor_id;
+            [HideInInspector] public string editor_id;
             public StateSO FromState;
             public StateSO ToState;
             public ConditionUsage[] Conditions;
