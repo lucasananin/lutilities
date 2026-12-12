@@ -1411,6 +1411,7 @@ MonoBehaviour:
   _onHealthChanged:
     m_PersistentCalls:
       m_Calls: []
+  _currentHealth: 0
 --- !u!65 &434849048
 BoxCollider:
   m_ObjectHideFlags: 0
